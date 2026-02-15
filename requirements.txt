@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+moviepy==1.0.3
+opencv-python
+numpy
+requests
+openai-whisper
+torch==2.10.0+cpu

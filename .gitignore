@@ -1,0 +1,6 @@
+.env
+uploads/
+*.mp4
+*.wav
+*.json
+__pycache__/
